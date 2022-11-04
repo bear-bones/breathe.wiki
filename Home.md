@@ -4,7 +4,7 @@
 
 * [Components](#components)
   * [scoping](#scoping)
-  * [lifecycle](#lifecycle)
+  * [lifecycle](#lifecycle-hooks)
   * [composition](#composition)
 * [Conditional rendering](#conditional-rendering)
 * [Data binding](#data-binding)
@@ -22,9 +22,20 @@
 
 ## Components
 
+Built with Web Components.
+
 ### Scoping
 
 ### Lifecycle
+|Breathe  |Angular|React|Vue|
+|---------|-------|-----|---|
+|insert   ||                     |created      |
+|render   ||componentWillMount   |beforeMount  |
+|engage   ||componentDidMount    |mounted      |
+|update   ||shouldComponentUpdate|beforeUpdate |
+|rerender ||                     |updated      |
+|disengage||componentWillUnmount |beforeUnmount|
+|destroy  ||                     |unmounted    |
 
 ### Composition
 
